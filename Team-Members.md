@@ -4,6 +4,7 @@ Team Members (alphabetical order)
 * Celine Wang - Designer
 * Daniel Zheng - Frontend Engineer
 * Daniela Miao - Co-founder / Engineering
+* Eli Blackman - Product
 * Ellery Addington-White - Lead Engineer
 * Eric Sun - Backend Engineer (part-time)
 * Erika Tharp - Frontend Intern
