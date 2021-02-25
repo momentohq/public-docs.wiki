@@ -1,4 +1,4 @@
-## What to Expect on First Day
+## What to Expect on Your First Day
 Welcome! We are excited to have you. While we recognize beginning your new job may feel fast and furious, there is plenty of time to become familiar with everything. We suggest starting with the following:
 * Get to know your teammates! Reach out and set up virtual coffee chats with folks you’ll be working with.
 * Set up various accounts and upload your profile picture
