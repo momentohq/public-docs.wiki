@@ -1,5 +1,5 @@
 Team Members (alphabetical order)
-* Daniela Miao - Co-founder / Engineering
+* Daniela Miao - Co-founder
 * Eli Blackman - Product
 * Ellery Addington-White - Engineer
 * Erika Tharp - Engineer
