@@ -1,6 +1,6 @@
 ## What to Expect on Your First Day
 Welcome! We are excited to have you. While we recognize beginning your new job may feel fast and furious, there is plenty of time to become familiar with everything. We suggest starting with the following:
-* Get to know your teammates! Reach out and set up virtual coffee chats with folks you’ll be working with.
+* Get to know your [teammates](https://github.com/momentohq/public-docs/wiki/Team-Members)! Reach out and set up virtual coffee chats with folks you’ll be working with.
 * Set up various accounts and upload your profile picture!
   * Slack
   * Email
@@ -31,7 +31,7 @@ At Momento, we strive to act consistently according to our company values, which
 Working as a distributed team means we have to be extra deliberate about how we communicate and build relationships with our colleagues. We follow a few tenets:
 * Write things down: asynchronous communication is the key to successful distributed workflows. We use Hub Wiki (on github) for reference documents, Google Docs for collaborative drafts, and Slack for day-to-day communication.
 * Overlapping work hours: we welcome employees from all over the world, and we want to give everyone flexibility to set their own full-time schedules. However, we ask everyone to maintain a minimum of 4 overlapping hours between 9am to 6pm Pacific Time. This ensures there are sufficient overlapping hours for the team to collaborate.
-* Follow just enough process: we create just enough process to manage work across various departments. For details on the engineering, product, and design process, please refer to the Team Sprint Process.
+* Follow just enough process: we create just enough process to manage work across various departments. For details on the engineering, product, and design process, please refer to the [Team Sprint Process wiki](https://github.com/momentohq/public-docs/wiki/Team-Processes).
 * Take our work seriously without taking ourselves too seriously: we take time to connect with our coworkers socially via monthly happy hours / game nights. Virtual coffee chats with coworkers are highly encouraged as well!
 
 ## Health Insurance Benefits
