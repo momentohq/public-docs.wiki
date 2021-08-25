@@ -52,3 +52,7 @@ After 12 months* of employment with Momento, all employees are eligible for Paid
 We ask that team members notify their manager of their intention to take parental leave as soon as it is practical. There will be no pause in stock vesting while the team member is on paid parental leave.
 
 *If an employee has been employed with Momento for less than 12 months, please talk to your manager to create a plan.
+
+
+## Home Office Budget
+Please speak to your manager about the budget for your home office setup. For all your communication related expenses (home internet, cell phone data etc), the company reimburses up to $50 each month.
