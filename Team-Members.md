@@ -7,3 +7,4 @@ Team Members (alphabetical order)
 * Kenny Chamberlin - Engineer
 * Khawaja Shams - Co-founder / CEO
 * Matt Straathof - Engineer
+* Meera Jindal - Engineer
